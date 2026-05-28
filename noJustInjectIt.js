@@ -42,5 +42,4 @@ app.post(`/${endpoint}`, (req, res) => {
 
 app.listen(port, () => {
     console.log(`NoJustInjectIt running on port ${port}`);
-    console.log(`Endpoint: /${endpoint}`);
 });
